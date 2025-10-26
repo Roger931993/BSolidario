@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "4JhZrOVW7IE=",
+  "success": true,
+  "projectFilePath": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Core.Auth.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\roger\\.nuget\\packages\\dapper\\2.1.35\\dapper.2.1.35.nupkg.sha512"
+  ],
+  "logs": []
+}

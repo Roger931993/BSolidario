@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "vki8oDS1UmFymFEiATzZDkDlwkcPDS6XrvL2a9vlmqM=",
+  "Source": "Core.Auth.API",
+  "BasePath": "_content/Core.Auth.API",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

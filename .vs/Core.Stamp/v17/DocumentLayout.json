@@ -1,0 +1,129 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\@Git_Repositorio\\Proyecto_UrbanDigital\\Core.Stamp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Stamp.API\\Core.Stamp.API.csproj|d:\\@git_repositorio\\proyecto_urbandigital\\core.stamp\\src\\core.stamp.api\\middlewares\\loggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Stamp.API\\Core.Stamp.API.csproj|solutionrelative:src\\core.stamp.api\\middlewares\\loggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Stamp.API\\Core.Stamp.API.csproj|d:\\@git_repositorio\\proyecto_urbandigital\\core.stamp\\src\\core.stamp.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Stamp.API\\Core.Stamp.API.csproj|solutionrelative:src\\core.stamp.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Stamp.API\\Core.Stamp.API.csproj|d:\\@git_repositorio\\proyecto_urbandigital\\core.stamp\\src\\core.stamp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Stamp.API\\Core.Stamp.API.csproj|solutionrelative:src\\core.stamp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Stamp.Persistence\\Core.Stamp.Persistence.csproj|d:\\@git_repositorio\\proyecto_urbandigital\\core.stamp\\src\\core.stamp.persistence\\repositories\\efcore\\config\\logs\\api_logs_headerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Stamp.Persistence\\Core.Stamp.Persistence.csproj|solutionrelative:src\\core.stamp.persistence\\repositories\\efcore\\config\\logs\\api_logs_headerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Stamp.Persistence\\Core.Stamp.Persistence.csproj|d:\\@git_repositorio\\proyecto_urbandigital\\core.stamp\\src\\core.stamp.persistence\\repositories\\efcore\\config\\logs\\api_logs_detailconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Stamp.Persistence\\Core.Stamp.Persistence.csproj|solutionrelative:src\\core.stamp.persistence\\repositories\\efcore\\config\\logs\\api_logs_detailconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoggingMiddleware.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Proyecto_UrbanDigital\\Core.Stamp\\src\\Core.Stamp.API\\Middlewares\\LoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "src\\Core.Stamp.API\\Middlewares\\LoggingMiddleware.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Proyecto_UrbanDigital\\Core.Stamp\\src\\Core.Stamp.API\\Middlewares\\LoggingMiddleware.cs",
+              "RelativeToolTip": "src\\Core.Stamp.API\\Middlewares\\LoggingMiddleware.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T00:55:57.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Proyecto_UrbanDigital\\Core.Stamp\\src\\Core.Stamp.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\Core.Stamp.API\\appsettings.Development.json",
+              "ToolTip": "D:\\@Git_Repositorio\\Proyecto_UrbanDigital\\Core.Stamp\\src\\Core.Stamp.API\\appsettings.Development.json",
+              "RelativeToolTip": "src\\Core.Stamp.API\\appsettings.Development.json",
+              "ViewState": "AQIAAEIAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-02T00:55:27.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Proyecto_UrbanDigital\\Core.Stamp\\src\\Core.Stamp.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Core.Stamp.API\\appsettings.json",
+              "ToolTip": "D:\\@Git_Repositorio\\Proyecto_UrbanDigital\\Core.Stamp\\src\\Core.Stamp.API\\appsettings.json",
+              "RelativeToolTip": "src\\Core.Stamp.API\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-02T00:55:24.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "api_logs_headerConfig.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Proyecto_UrbanDigital\\Core.Stamp\\src\\Core.Stamp.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_logs_headerConfig.cs",
+              "RelativeDocumentMoniker": "src\\Core.Stamp.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_logs_headerConfig.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Proyecto_UrbanDigital\\Core.Stamp\\src\\Core.Stamp.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_logs_headerConfig.cs",
+              "RelativeToolTip": "src\\Core.Stamp.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_logs_headerConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T00:55:11.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "api_logs_detailConfig.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Proyecto_UrbanDigital\\Core.Stamp\\src\\Core.Stamp.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_logs_detailConfig.cs",
+              "RelativeDocumentMoniker": "src\\Core.Stamp.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_logs_detailConfig.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Proyecto_UrbanDigital\\Core.Stamp\\src\\Core.Stamp.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_logs_detailConfig.cs",
+              "RelativeToolTip": "src\\Core.Stamp.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_logs_detailConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T00:55:10.672Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

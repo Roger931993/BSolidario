@@ -1,0 +1,1006 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.api\\extensions\\authorizeservicesregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|solutionrelative:src\\core.auth.api\\extensions\\authorizeservicesregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\features\\auth\\handlers\\authcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\features\\auth\\handlers\\authcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.persistence\\repositories\\efcore\\loggrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|solutionrelative:src\\core.auth.persistence\\repositories\\efcore\\loggrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.persistence\\repositories\\efcore\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|solutionrelative:src\\core.auth.persistence\\repositories\\efcore\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|solutionrelative:src\\core.auth.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|solutionrelative:src\\core.auth.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.api\\middlewares\\loggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|solutionrelative:src\\core.auth.api\\middlewares\\loggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.persistence\\repositories\\efcore\\config\\logs\\api_log_auth_headerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|solutionrelative:src\\core.auth.persistence\\repositories\\efcore\\config\\logs\\api_log_auth_headerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.persistence\\repositories\\efcore\\config\\logs\\api_log_auth_detailconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|solutionrelative:src\\core.auth.persistence\\repositories\\efcore\\config\\logs\\api_log_auth_detailconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.domain\\models\\loggingmdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|solutionrelative:src\\core.auth.domain\\models\\loggingmdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.domain\\models\\consultapermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|solutionrelative:src\\core.auth.domain\\models\\consultapermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.domain\\models\\apilogsheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|solutionrelative:src\\core.auth.domain\\models\\apilogsheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.domain\\models\\apilogsdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|solutionrelative:src\\core.auth.domain\\models\\apilogsdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Migrations\\20251026043628_MigrationInit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Core.Auth.Persistence\\Migrations\\20251026043628_MigrationInit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|solutionrelative:src\\core.auth.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|solutionrelative:src\\core.auth.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|solutionrelative:src\\core.auth.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.api\\extensions\\credentialclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|solutionrelative:src\\core.auth.api\\extensions\\credentialclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.persistence\\repositories\\dapper\\common\\repositorycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|solutionrelative:src\\core.auth.persistence\\repositories\\dapper\\common\\repositorycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.persistence\\repositories\\dapper\\common\\repositoryprocedures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|solutionrelative:src\\core.auth.persistence\\repositories\\dapper\\common\\repositoryprocedures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\interfaces\\persistence\\iloggrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\interfaces\\persistence\\iloggrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.persistence\\contexts\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|solutionrelative:src\\core.auth.persistence\\contexts\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.persistence\\extensions\\efextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|solutionrelative:src\\core.auth.persistence\\extensions\\efextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.persistence\\extensions\\dapperextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|solutionrelative:src\\core.auth.persistence\\extensions\\dapperextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.persistence\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|solutionrelative:src\\core.auth.persistence\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\common\\errorcatalogexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\common\\errorcatalogexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.infrastructure\\extensions\\externalservicesextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|solutionrelative:src\\core.auth.infrastructure\\extensions\\externalservicesextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.infrastructure\\extensions\\serviceextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|solutionrelative:src\\core.auth.infrastructure\\extensions\\serviceextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\features\\auth\\commands\\authcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\features\\auth\\commands\\authcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\common\\permissionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\common\\permissionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.api\\controllers\\commoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CB992F-81E3-4B11-A208-8B39A75DC352}|src\\Core.Auth.API\\Core.Auth.API.csproj|solutionrelative:src\\core.auth.api\\controllers\\commoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72D41AC-C01B-4716-9B27-5106470C0B2F}|src\\Core.Auth.Shared\\Core.Auth.Shared.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.shared\\constants\\generals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72D41AC-C01B-4716-9B27-5106470C0B2F}|src\\Core.Auth.Shared\\Core.Auth.Shared.csproj|solutionrelative:src\\core.auth.shared\\constants\\generals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72D41AC-C01B-4716-9B27-5106470C0B2F}|src\\Core.Auth.Shared\\Core.Auth.Shared.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.shared\\constants\\procedures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72D41AC-C01B-4716-9B27-5106470C0B2F}|src\\Core.Auth.Shared\\Core.Auth.Shared.csproj|solutionrelative:src\\core.auth.shared\\constants\\procedures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\interfaces\\persistence\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\interfaces\\persistence\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\dtos\\customer\\getusercustomeraccountbyuserresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\dtos\\customer\\getusercustomeraccountbyuserresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\features\\basecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\features\\basecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|solutionrelative:src\\core.auth.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\dtos\\administrator\\getpermissionroleresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\dtos\\administrator\\getpermissionroleresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.domain\\enums\\enumtypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|solutionrelative:src\\core.auth.domain\\enums\\enumtypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.domain\\entities\\api_log_auth_header.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|solutionrelative:src\\core.auth.domain\\entities\\api_log_auth_header.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.domain\\entities\\api_log_auth_detail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74D74C77-D472-4578-B2A6-6DAB5F1CD9DC}|src\\Core.Auth.Domain\\Core.Auth.Domain.csproj|solutionrelative:src\\core.auth.domain\\entities\\api_log_auth_detail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|solutionrelative:src\\core.auth.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\dtos\\base\\responsebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\dtos\\base\\responsebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.infrastructure\\services\\common\\api\\apiconnectiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|solutionrelative:src\\core.auth.infrastructure\\services\\common\\api\\apiconnectiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72D41AC-C01B-4716-9B27-5106470C0B2F}|src\\Core.Auth.Shared\\Core.Auth.Shared.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.shared\\helpers\\util.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72D41AC-C01B-4716-9B27-5106470C0B2F}|src\\Core.Auth.Shared\\Core.Auth.Shared.csproj|solutionrelative:src\\core.auth.shared\\helpers\\util.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\dtos\\base\\responsebaseerror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\dtos\\base\\responsebaseerror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\dtos\\administrator\\getmenuitemresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\dtos\\administrator\\getmenuitemresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\dtos\\userservice\\registerlastloginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\dtos\\userservice\\registerlastloginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\dtos\\userservice\\getuserresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\dtos\\userservice\\getuserresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.infrastructure\\services\\common\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|solutionrelative:src\\core.auth.infrastructure\\services\\common\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\dtos\\userservice\\getuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\dtos\\userservice\\getuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\interfaces\\base\\ierrorcatalogexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\interfaces\\base\\ierrorcatalogexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\dtos\\catalog\\geterrorbyidresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\dtos\\catalog\\geterrorbyidresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\dtos\\catalog\\catalog_errordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\dtos\\catalog\\catalog_errordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\dtos\\sendemail\\emailresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\dtos\\sendemail\\emailresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.application\\dtos\\sendemail\\pushrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BDFD148-2602-4F77-87B3-DCAD7A06E085}|src\\Core.Auth.Application\\Core.Auth.Application.csproj|solutionrelative:src\\core.auth.application\\dtos\\sendemail\\pushrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.infrastructure\\services\\common\\api\\urlhttpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|solutionrelative:src\\core.auth.infrastructure\\services\\common\\api\\urlhttpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.infrastructure\\services\\common\\api\\iapiurl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|solutionrelative:src\\core.auth.infrastructure\\services\\common\\api\\iapiurl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.infrastructure\\services\\common\\api\\apiurl..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E8EEE3-CECF-4BAC-BF98-0843C004A2C1}|src\\Core.Auth.Infrastructure\\Core.Auth.Infrastructure.csproj|solutionrelative:src\\core.auth.infrastructure\\services\\common\\api\\apiurl..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|d:\\@git_repositorio\\solidario\\core.auth\\src\\core.auth.persistence\\migrations\\20251026044315_migration-init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA9766B4-071D-4ECD-86C5-7D53FA342A55}|src\\Core.Auth.Persistence\\Core.Auth.Persistence.csproj|solutionrelative:src\\core.auth.persistence\\migrations\\20251026044315_migration-init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthCommandHandler.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Features\\Auth\\Handlers\\AuthCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\Features\\Auth\\Handlers\\AuthCommandHandler.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Features\\Auth\\Handlers\\AuthCommandHandler.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\Features\\Auth\\Handlers\\AuthCommandHandler.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAB2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T03:25:37.417Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthorizeServicesRegistration.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\Extensions\\AuthorizeServicesRegistration.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.API\\Extensions\\AuthorizeServicesRegistration.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\Extensions\\AuthorizeServicesRegistration.cs",
+              "RelativeToolTip": "src\\Core.Auth.API\\Extensions\\AuthorizeServicesRegistration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T05:05:44.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Repositories\\EFCore\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Persistence\\Repositories\\EFCore\\AuthRepository.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Repositories\\EFCore\\AuthRepository.cs",
+              "RelativeToolTip": "src\\Core.Auth.Persistence\\Repositories\\EFCore\\AuthRepository.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAgwLoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T03:20:05.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoggRepository.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Repositories\\EFCore\\LoggRepository.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Persistence\\Repositories\\EFCore\\LoggRepository.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Repositories\\EFCore\\LoggRepository.cs",
+              "RelativeToolTip": "src\\Core.Auth.Persistence\\Repositories\\EFCore\\LoggRepository.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAkwB4AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T18:34:49.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Core.Auth.API\\appsettings.json",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\appsettings.json",
+              "RelativeToolTip": "src\\Core.Auth.API\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-04T05:11:36.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\Core.Auth.API\\appsettings.Development.json",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\appsettings.Development.json",
+              "RelativeToolTip": "src\\Core.Auth.API\\appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-16T03:24:17.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoggingMiddleware.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\Middlewares\\LoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.API\\Middlewares\\LoggingMiddleware.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\Middlewares\\LoggingMiddleware.cs",
+              "RelativeToolTip": "src\\Core.Auth.API\\Middlewares\\LoggingMiddleware.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAA7wCYAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T04:16:14.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "api_log_auth_headerConfig.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_log_auth_headerConfig.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_log_auth_headerConfig.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_log_auth_headerConfig.cs",
+              "RelativeToolTip": "src\\Core.Auth.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_log_auth_headerConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T23:24:51.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "api_log_auth_detailConfig.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_log_auth_detailConfig.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_log_auth_detailConfig.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_log_auth_detailConfig.cs",
+              "RelativeToolTip": "src\\Core.Auth.Persistence\\Repositories\\EFCore\\Config\\Logs\\api_log_auth_detailConfig.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAIwAsAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T23:24:42.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoggingMdl.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Models\\LoggingMdl.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Domain\\Models\\LoggingMdl.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Models\\LoggingMdl.cs",
+              "RelativeToolTip": "src\\Core.Auth.Domain\\Models\\LoggingMdl.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T05:00:26.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ConsultaPermission.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Models\\ConsultaPermission.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Domain\\Models\\ConsultaPermission.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Models\\ConsultaPermission.cs",
+              "RelativeToolTip": "src\\Core.Auth.Domain\\Models\\ConsultaPermission.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T05:00:28.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.API\\Program.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\Program.cs",
+              "RelativeToolTip": "src\\Core.Auth.API\\Program.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAYwCwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T04:29:31.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20251026044315_Migration-Init.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Migrations\\20251026044315_Migration-Init.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Persistence\\Migrations\\20251026044315_Migration-Init.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Migrations\\20251026044315_Migration-Init.cs",
+              "RelativeToolTip": "src\\Core.Auth.Persistence\\Migrations\\20251026044315_Migration-Init.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAABcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T04:43:15.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApiLogsDetails.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Models\\ApiLogsDetails.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Domain\\Models\\ApiLogsDetails.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Models\\ApiLogsDetails.cs",
+              "RelativeToolTip": "src\\Core.Auth.Domain\\Models\\ApiLogsDetails.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T05:00:25.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApiLogsHeader.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Models\\ApiLogsHeader.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Domain\\Models\\ApiLogsHeader.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Models\\ApiLogsHeader.cs",
+              "RelativeToolTip": "src\\Core.Auth.Domain\\Models\\ApiLogsHeader.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T05:00:25.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20251026043628_MigrationInit.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Migrations\\20251026043628_MigrationInit.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Persistence\\Migrations\\20251026043628_MigrationInit.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Migrations\\20251026043628_MigrationInit.cs",
+              "RelativeToolTip": "src\\Core.Auth.Persistence\\Migrations\\20251026043628_MigrationInit.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T04:36:28.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CredentialClient.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\Extensions\\CredentialClient.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.API\\Extensions\\CredentialClient.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\Extensions\\CredentialClient.cs",
+              "RelativeToolTip": "src\\Core.Auth.API\\Extensions\\CredentialClient.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAowBEAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T04:24:05.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\Core.Auth.API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\Core.Auth.API\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-26T01:26:52.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "src\\Core.Auth.API\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T04:26:05.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EFExtensions.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Extensions\\EFExtensions.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Persistence\\Extensions\\EFExtensions.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Extensions\\EFExtensions.cs",
+              "RelativeToolTip": "src\\Core.Auth.Persistence\\Extensions\\EFExtensions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T23:27:32.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ILoggRepository.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Interfaces\\Persistence\\ILoggRepository.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\Interfaces\\Persistence\\ILoggRepository.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Interfaces\\Persistence\\ILoggRepository.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\Interfaces\\Persistence\\ILoggRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAYAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T23:16:46.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Contexts\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Persistence\\Contexts\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Contexts\\ApplicationDbContext.cs",
+              "RelativeToolTip": "src\\Core.Auth.Persistence\\Contexts\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T18:35:49.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RepositoryCommand.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Repositories\\Dapper\\Common\\RepositoryCommand.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Persistence\\Repositories\\Dapper\\Common\\RepositoryCommand.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Repositories\\Dapper\\Common\\RepositoryCommand.cs",
+              "RelativeToolTip": "src\\Core.Auth.Persistence\\Repositories\\Dapper\\Common\\RepositoryCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkBAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:04:48.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DapperExtensions.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Extensions\\DapperExtensions.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Persistence\\Extensions\\DapperExtensions.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Extensions\\DapperExtensions.cs",
+              "RelativeToolTip": "src\\Core.Auth.Persistence\\Extensions\\DapperExtensions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAABaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T23:27:18.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RepositoryProcedures.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Repositories\\Dapper\\Common\\RepositoryProcedures.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Persistence\\Repositories\\Dapper\\Common\\RepositoryProcedures.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\Repositories\\Dapper\\Common\\RepositoryProcedures.cs",
+              "RelativeToolTip": "src\\Core.Auth.Persistence\\Repositories\\Dapper\\Common\\RepositoryProcedures.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAwwBgAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:04:15.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Persistence\\DependencyInjection.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Persistence\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\Core.Auth.Persistence\\DependencyInjection.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T23:28:18.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PermissionService.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Common\\PermissionService.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\Common\\PermissionService.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Common\\PermissionService.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\Common\\PermissionService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T22:55:42.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AuthCommand.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Features\\Auth\\Commands\\AuthCommand.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\Features\\Auth\\Commands\\AuthCommand.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Features\\Auth\\Commands\\AuthCommand.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\Features\\Auth\\Commands\\AuthCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T23:32:44.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ServiceExtension.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\Extensions\\ServiceExtension.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Infrastructure\\Extensions\\ServiceExtension.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\Extensions\\ServiceExtension.cs",
+              "RelativeToolTip": "src\\Core.Auth.Infrastructure\\Extensions\\ServiceExtension.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T04:23:36.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ErrorCatalogException.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Common\\ErrorCatalogException.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\Common\\ErrorCatalogException.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Common\\ErrorCatalogException.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\Common\\ErrorCatalogException.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T00:20:27.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ExternalServicesExtensions.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\Extensions\\ExternalServicesExtensions.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Infrastructure\\Extensions\\ExternalServicesExtensions.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\Extensions\\ExternalServicesExtensions.cs",
+              "RelativeToolTip": "src\\Core.Auth.Infrastructure\\Extensions\\ExternalServicesExtensions.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAgwCgAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T04:25:33.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CommonController.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\Controllers\\CommonController.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.API\\Controllers\\CommonController.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.API\\Controllers\\CommonController.cs",
+              "RelativeToolTip": "src\\Core.Auth.API\\Controllers\\CommonController.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAAAowBAAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T04:49:02.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Generals.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Shared\\Constants\\Generals.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Shared\\Constants\\Generals.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Shared\\Constants\\Generals.cs",
+              "RelativeToolTip": "src\\Core.Auth.Shared\\Constants\\Generals.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T00:10:01.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Procedures.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Shared\\Constants\\Procedures.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Shared\\Constants\\Procedures.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Shared\\Constants\\Procedures.cs",
+              "RelativeToolTip": "src\\Core.Auth.Shared\\Constants\\Procedures.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T00:10:02.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Interfaces\\Persistence\\IAuthRepository.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\Interfaces\\Persistence\\IAuthRepository.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Interfaces\\Persistence\\IAuthRepository.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\Interfaces\\Persistence\\IAuthRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwBIAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T03:20:40.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GetUserCustomerAccountByUserResponse.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\Customer\\GetUserCustomerAccountByUserResponse.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\DTOs\\Customer\\GetUserCustomerAccountByUserResponse.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\Customer\\GetUserCustomerAccountByUserResponse.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\DTOs\\Customer\\GetUserCustomerAccountByUserResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T17:22:04.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BaseCommand.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Features\\BaseCommand.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\Features\\BaseCommand.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Features\\BaseCommand.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\Features\\BaseCommand.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAQwCIAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T00:26:09.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Domain\\Entities\\BaseEntity.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "src\\Core.Auth.Domain\\Entities\\BaseEntity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T23:17:37.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "GetPermissionRoleResponse.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\Administrator\\GetPermissionRoleResponse.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\DTOs\\Administrator\\GetPermissionRoleResponse.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\Administrator\\GetPermissionRoleResponse.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\DTOs\\Administrator\\GetPermissionRoleResponse.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAIwBoAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T23:25:15.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "api_log_auth_header.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Entities\\api_log_auth_header.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Domain\\Entities\\api_log_auth_header.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Entities\\api_log_auth_header.cs",
+              "RelativeToolTip": "src\\Core.Auth.Domain\\Entities\\api_log_auth_header.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T23:17:31.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "api_log_auth_detail.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Entities\\api_log_auth_detail.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Domain\\Entities\\api_log_auth_detail.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Entities\\api_log_auth_detail.cs",
+              "RelativeToolTip": "src\\Core.Auth.Domain\\Entities\\api_log_auth_detail.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T23:17:07.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "EnumTypes.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Enums\\EnumTypes.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Domain\\Enums\\EnumTypes.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Domain\\Enums\\EnumTypes.cs",
+              "RelativeToolTip": "src\\Core.Auth.Domain\\Enums\\EnumTypes.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAAABMAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T00:25:04.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ResponseBase.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\Base\\ResponseBase.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\DTOs\\Base\\ResponseBase.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\Base\\ResponseBase.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\DTOs\\Base\\ResponseBase.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T00:23:43.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\Core.Auth.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T04:29:40.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ApiConnectionDto.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\ApiConnectionDto.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\ApiConnectionDto.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\ApiConnectionDto.cs",
+              "RelativeToolTip": "src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\ApiConnectionDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T03:21:41.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Util.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Shared\\Helpers\\Util.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Shared\\Helpers\\Util.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Shared\\Helpers\\Util.cs",
+              "RelativeToolTip": "src\\Core.Auth.Shared\\Helpers\\Util.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T00:19:41.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ResponseBaseError.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\Base\\ResponseBaseError.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\DTOs\\Base\\ResponseBaseError.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\Base\\ResponseBaseError.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\DTOs\\Base\\ResponseBaseError.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAIAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T04:08:44.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "GetMenuItemResponse.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\Administrator\\GetMenuItemResponse.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\DTOs\\Administrator\\GetMenuItemResponse.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\Administrator\\GetMenuItemResponse.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\DTOs\\Administrator\\GetMenuItemResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAQAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T23:51:49.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "RegisterLastLoginResponse.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\UserService\\RegisterLastLoginResponse.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\DTOs\\UserService\\RegisterLastLoginResponse.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\UserService\\RegisterLastLoginResponse.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\DTOs\\UserService\\RegisterLastLoginResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T04:41:13.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "GetUserResponse.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\UserService\\GetUserResponse.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\DTOs\\UserService\\GetUserResponse.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\UserService\\GetUserResponse.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\DTOs\\UserService\\GetUserResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T03:37:38.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "GetUserRequest.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\UserService\\GetUserRequest.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\DTOs\\UserService\\GetUserRequest.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\UserService\\GetUserRequest.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\DTOs\\UserService\\GetUserRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAIAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T03:36:13.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "BaseService.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\Services\\Common\\BaseService.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Infrastructure\\Services\\Common\\BaseService.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\Services\\Common\\BaseService.cs",
+              "RelativeToolTip": "src\\Core.Auth.Infrastructure\\Services\\Common\\BaseService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T03:22:07.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IErrorCatalogException.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Interfaces\\Base\\IErrorCatalogException.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\Interfaces\\Base\\IErrorCatalogException.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\Interfaces\\Base\\IErrorCatalogException.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\Interfaces\\Base\\IErrorCatalogException.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T00:27:16.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "GetErrorByIdResponse.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\Catalog\\GetErrorByIdResponse.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\DTOs\\Catalog\\GetErrorByIdResponse.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\Catalog\\GetErrorByIdResponse.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\DTOs\\Catalog\\GetErrorByIdResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAIAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T00:20:15.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "catalog_errorDto.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\Catalog\\catalog_errorDto.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\DTOs\\Catalog\\catalog_errorDto.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\Catalog\\catalog_errorDto.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\DTOs\\Catalog\\catalog_errorDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T00:20:11.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "EmailResponse.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\SendEmail\\EmailResponse.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\DTOs\\SendEmail\\EmailResponse.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\SendEmail\\EmailResponse.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\DTOs\\SendEmail\\EmailResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAQAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T03:35:05.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "PushRequest.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\SendEmail\\PushRequest.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Application\\DTOs\\SendEmail\\PushRequest.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Application\\DTOs\\SendEmail\\PushRequest.cs",
+              "RelativeToolTip": "src\\Core.Auth.Application\\DTOs\\SendEmail\\PushRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T03:23:38.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "UrlHttpDto.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\UrlHttpDto.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\UrlHttpDto.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\UrlHttpDto.cs",
+              "RelativeToolTip": "src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\UrlHttpDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T03:22:02.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "IApiUrl.cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\IApiUrl.cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\IApiUrl.cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\IApiUrl.cs",
+              "RelativeToolTip": "src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\IApiUrl.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T03:21:56.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ApiUrl..cs",
+              "DocumentMoniker": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\ApiUrl..cs",
+              "RelativeDocumentMoniker": "src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\ApiUrl..cs",
+              "ToolTip": "D:\\@Git_Repositorio\\Solidario\\Core.Auth\\src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\ApiUrl..cs",
+              "RelativeToolTip": "src\\Core.Auth.Infrastructure\\Services\\Common\\Api\\ApiUrl..cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T03:21:52.167Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
